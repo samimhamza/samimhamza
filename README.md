@@ -4,11 +4,13 @@
   <img src="https://komarev.com/ghpvc/?username=samimhamza&label=Profile%20views&color=0e75b6&style=flat" alt="Profile Views" />
 </p>
 
-### **AI Engineer & Software Engineer**
-Building enterprise AI applications, robust backend microservices, and full-stack business platforms.
+### **Applied AI / Software Engineer**
+Building applied AI applications, robust backend services, and full-stack business platforms.
 
 📍 Jyväskylä, Finland  
 🌐 [Portfolio (samimhamza.com)](https://www.samimhamza.com/) · 💼 [LinkedIn](https://www.linkedin.com/in/ahmadsamimhamza/) · ✉️ [Email](mailto:samim.hamza7@gmail.com)
+
+🔎 **Open to** full-time, trainee, and part-time roles · able to relocate within Finland · no employer sponsorship needed
 
 ---
 
@@ -18,6 +20,7 @@ Building enterprise AI applications, robust backend microservices, and full-stac
 - 🎓 **Education**: MSc in Artificial Intelligence at University of Jyväskylä *(Expected May 2027)*.
 - 🔬 **Thesis Research**: LLM-assisted validation for multi-objective optimization in Finnish forest planning.
 - 💼 **Experience**: 5 years of software engineering experience delivering production systems.
+- 🏢 **Recent roles**: Software Development Specialist (AI/ML) - Fixed-Term Summer Contract at Konecranes (2026); Senior Software Engineer at Ramaki Group.
 - 🛠️ **Daily Drivers**: Python, TypeScript, React / Next.js, NestJS, PHP / Laravel, PostgreSQL, AWS, Cursor, Antigravity.
 
 ---
@@ -34,7 +37,7 @@ Building enterprise AI applications, robust backend microservices, and full-stac
 
 ### 🚀 Selected Projects
 
-- 🤖 **[Enterprise RAG & Multi-Agent Assistant](https://www.samimhamza.com/projects#enterprise-rag)** — 100+ document internal knowledge assistant benchmarked across AWS Bedrock, LangChain, and LangGraph with PostgreSQL evaluation.
+- 🤖 **[Konecranes RAG Knowledge Assistant (Proof of Concept)](https://www.samimhamza.com/projects#enterprise-rag)** — Evaluated RAG proof of concept over technical documents (PDF, XML, XLSX), comparing approaches across AWS Bedrock, LangChain, and LangGraph with PostgreSQL-backed evaluation; documented and handed over, not taken into production use.
 - 🚢 **[Freight & Logistics ERP System](https://amirsahra.com/)** — End-to-end cloud ERP for international ocean freight forwarding, container manifests, and dual-ledger accounting built with Laravel, Filament, and PostgreSQL.
 - 🛒 **[Dara.af E-Commerce Platform](https://dara.af/)** — Production marketplace platform supporting daily customer transactions, built with Laravel, Next.js, and PostgreSQL.
 - 📦 **[PGL ERP System](https://pglsystem.com/)** — Multi-department enterprise ERP and logistics modules built with NestJS, React, and PostgreSQL.
