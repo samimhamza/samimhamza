@@ -37,7 +37,7 @@ Building applied AI applications, robust backend services, and full-stack busine
 
 ### 🚀 Selected Projects
 
-- 🤖 **[Konecranes RAG Knowledge Assistant (Proof of Concept)](https://www.samimhamza.com/projects#enterprise-rag)** — Evaluated RAG proof of concept over technical documents (PDF, XML, XLSX), comparing approaches across AWS Bedrock, LangChain, and LangGraph with PostgreSQL-backed evaluation; documented and handed over, not taken into production use.
+- 🤖 **[Konecranes RAG Knowledge Assistant (Proof of Concept)](https://www.samimhamza.com/projects#enterprise-rag)** — Evaluated RAG proof of concept over technical documents (PDF, XML, XLSX), comparing approaches across AWS Bedrock, LangChain, and LangGraph with PostgreSQL-backed evaluation; documented and handed over.
 - 🚢 **[Freight & Logistics ERP System](https://amirsahra.com/)** — End-to-end cloud ERP for international ocean freight forwarding, container manifests, and dual-ledger accounting built with Laravel, Filament, and PostgreSQL.
 - 🛒 **[Dara.af E-Commerce Platform](https://dara.af/)** — Production marketplace platform supporting daily customer transactions, built with Laravel, Next.js, and PostgreSQL.
 - 📦 **[PGL ERP System](https://pglsystem.com/)** — Multi-department enterprise ERP and logistics modules built with NestJS, React, and PostgreSQL.
