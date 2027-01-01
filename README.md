@@ -20,7 +20,7 @@ Building applied AI applications, robust backend services, and full-stack busine
 - 🎓 **Education**: MSc in Artificial Intelligence at University of Jyväskylä *(Expected May 2027)*.
 - 🔬 **Thesis Research**: LLM-assisted validation for multi-objective optimization in Finnish forest planning.
 - 💼 **Experience**: 5 years of software engineering experience delivering production systems.
-- 🏢 **Recent roles**: Software Development Specialist (AI/ML) - Fixed-Term Summer Contract at Konecranes (2026); Senior Software Engineer at Ramaki Group.
+- 🏢 **Recent roles**: Software Development Specialist (AI/ML) - Summer Contract at Konecranes (2026); Senior Software Engineer at Ramaki Group.
 - 🛠️ **Daily Drivers**: Python, TypeScript, React / Next.js, NestJS, PHP / Laravel, PostgreSQL, AWS, Cursor, Antigravity.
 
 ---
