@@ -21,23 +21,24 @@ Building applied AI applications, robust backend services, and full-stack busine
 - 🔬 **Thesis Research**: LLM-assisted validation for multi-objective optimization in Finnish forest planning.
 - 💼 **Experience**: 5 years of software engineering experience delivering production systems.
 - 🏢 **Recent roles**: Software Development Specialist (AI/ML) - Summer Contract at Konecranes (2026); Senior Software Engineer at Ramaki Group.
-- 🛠️ **Daily Drivers**: Python, TypeScript, React / Next.js, NestJS, PHP / Laravel, PostgreSQL, AWS, Cursor, Antigravity.
+- 🛠️ **Daily Drivers**: Python, TypeScript, React / Next.js, NestJS, PHP / Laravel, PostgreSQL, AWS, Claude Code, Cursor.
 
 ---
 
 ### 🛠️ Tech Stack & Capabilities
 
-- **Applied AI & GenAI**: RAG Architectures, Multi-Agent Systems, LangGraph, LangChain, AWS Bedrock, ChromaDB, LLM Evaluation
-- **Backend & Data**: Python (FastAPI), TypeScript (NestJS, Node.js), PHP (Laravel), PostgreSQL, Redis, RESTful APIs
-- **Frontend**: React, Next.js, Livewire, Filament v5, Tailwind CSS
-- **Cloud & DevOps**: AWS (ECS, Amplify, RDS, S3, CloudWatch), Docker, CI/CD, Linux
-- **AI-Assisted Engineering**: Cursor, Claude Code, Antigravity
+- **Applied AI**: RAG & Hybrid Search (BM25 + Dense Vectors), Reciprocal Rank Fusion & Cross-Encoder Reranking, LangGraph, LangChain, AWS Bedrock, LLM Evaluation, Vector Stores (Qdrant, ChromaDB, pgvector)
+- **Backend & Data**: Python (FastAPI), TypeScript (NestJS, Node.js), PHP (Laravel), PostgreSQL, REST APIs
+- **Frontend**: React, Next.js, Tailwind CSS
+- **Cloud & Delivery**: AWS (ECS, RDS, S3, CloudWatch), Docker, CI/CD (GitHub Actions)
+- **Also worked with**: Django, Vue.js, Nuxt.js, Material UI, Mantine, Filament & Livewire, MySQL, Redis, WebSockets, Claude Code & Cursor
 
 ---
 
 ### 🚀 Selected Projects
 
 - 🤖 **[Konecranes RAG Knowledge Assistant (Proof of Concept)](https://www.samimhamza.com/projects#enterprise-rag)** — Evaluated RAG proof of concept over technical documents (PDF, XML, XLSX), comparing approaches across AWS Bedrock, LangChain, and LangGraph with PostgreSQL-backed evaluation; documented and handed over.
+- 🔎 **[CRAG Hybrid Retriever](https://github.com/samimhamza/crag-hybrid-retriever)** — Open-source Python library for hybrid search: BM25 + dense vectors with Reciprocal Rank Fusion, cross-encoder reranking, relevance grading, and IR evaluation metrics (Precision@K, Recall@K, MRR, NDCG@K).
 - 🚢 **[Freight & Logistics ERP System](https://amirsahra.com/)** — End-to-end cloud ERP for international ocean freight forwarding, container manifests, and dual-ledger accounting built with Laravel, Filament, and PostgreSQL.
 - 🛒 **[Dara.af E-Commerce Platform](https://dara.af/)** — Production marketplace platform supporting daily customer transactions, built with Laravel, Next.js, and PostgreSQL.
 - 📦 **[PGL ERP System](https://pglsystem.com/)** — Multi-department enterprise ERP and logistics modules built with NestJS, React, and PostgreSQL.
